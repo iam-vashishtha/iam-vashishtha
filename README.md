@@ -1,8 +1,8 @@
 # 👋 Hi, I’m Vishal Vashishtha
 
-💻  Aspiring **DevOps Engineer** with hands-on experience in **AWS, Kubernetes, Terraform, Ansible, and CI/CD**.  
-⚡ Keen to build scalable cloud infrastructure, automating deployments, and implementing monitoring solutions.  
-🚀 Passionate about Cloud, SRE, and modern DevOps practices.  
+MCA graduate (2026) with paid internship experience at Larsen & Toubro Limited and hands-on skills in
+Linux, AWS, Terraform, Docker, Kubernetes, CI/CD, and monitoring. Seeking a full-time DevOps or Cloud
+Infrastructure Engineer role. 
 
 ---
 
